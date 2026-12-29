@@ -10,16 +10,7 @@
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    UI["React 19 + TypeScript + Vite 6\n(Swiss UI + Leaflet Maps)"] -->|"REST (JWT) + Socket.IO"| API["Express 5 + Socket.IO\n(Node.js + TypeScript :5000)"]
-    API -->|"Auth + PostgreSQL (RLS)"| SB["Supabase Database & Auth"]
-    API -->|"Signed Photo Uploads"| CLD["Cloudinary CDN"]
-    API -->|"Legacy Signed URLs"| SBS["Supabase Private Storage"]
-    API -->|"Geocoding & Reverse"| OSM["OpenStreetMap / Nominatim"]
-    API -.->|"Optional Mail"| SMTP["Nodemailer SMTP"]
-    API -.->|"Planned Vision AI"| AI["FastAPI AI Service (:8000)"]
-```
+![ReClaim System Architecture](docs/images/architecture.png)
 
 - **Frontend (`frontend/`):** React 19 SPA with Tailwind CSS 3, React Router role guards, Axios auto-refresh interceptor, Leaflet/OpenStreetMap location picker, Socket.IO real-time updates, and Recharts analytics.
 - **Backend (`backend/`):** Express 5 API handling RBAC (`USER`, `STAFF`, `ADMIN`), Multer + magic-byte upload validation, signed Cloudinary uploads, Haversine distance search, rule-based matching, handover verification, and audit logging.
@@ -30,15 +21,7 @@ flowchart LR
 
 ## Real-World Workflow
 
-```mermaid
-flowchart LR
-    A["1. USER Reports Lost Item\n(LST-... + Photo + Pin)"] --> C["3. Matching Engine\n(Text, Geo, Time, Category)"]
-    B["2. STAFF Registers Found Item\n(FND-... + Photo + Vault)"] --> C
-    C --> D["4. Staff Confirms Match\n& Alerts USER"]
-    D --> E["5. USER Submits Claim\n(CLM-... + Proof/Evidence)"]
-    E --> F["6. STAFF Verifies & Approves\n(Request Evidence / Reject / Approve)"]
-    F --> G["7. Verified Handover\n(RETURNED / RECOVERED + Audit)"]
-```
+![ReClaim Recovery Workflow](docs/images/workflow.png)
 
 1. **Auth & Provisioning:** Users sign up (`/signup`, email confirmation via Supabase Auth) or sign in (`/login`); Admins provision confirmed `USER`/`STAFF` accounts, and isolated `Demo USER`/`STAFF`/`ADMIN` buttons support instant sandbox testing.
 2. **Report & Custody Intake:** Users file private lost reports (`LST-...`); Staff log found items (`FND-...`) with physical found coordinates separate from internal custody vaults (`storage_locations`).
@@ -78,6 +61,7 @@ Smart-Lost-Found/
 ├── frontend/                  # React 19 + Vite SPA (:5173) & public/images/
 ├── backend/                   # Express 5 + Socket.IO API (:5000) & supabase/migrations/ (9 SQL files)
 ├── ai-service/                # Optional FastAPI AI scaffold (:8000)
+├── docs/images/               # Visual architecture & workflow diagrams
 ├── scripts/run-dev.mjs        # Concurrent backend + frontend dev runner
 ├── .env.example               # Combined reference template
 └── .gitignore                 # Excludes .env*, node_modules, dist, uploads/*, .venv
