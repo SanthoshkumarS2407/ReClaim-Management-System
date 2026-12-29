@@ -1,0 +1,326 @@
+{
+  "laptops-and-tablets": {
+    "category": "Laptops & Tablets",
+    "kind": "category",
+    "file": "laptops-and-tablets.jpg",
+    "bytes": 159716,
+    "title": "File:Lenovo Thinkpad - Three different sizes.jpg",
+    "license": "CC BY 2.0",
+    "author": "Robert from Zoetermeer, Netherlands",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lenovo_Thinkpad_-_Three_different_sizes.jpg"
+  },
+  "watches": {
+    "category": "Watches",
+    "kind": "category",
+    "file": "watches.jpg",
+    "bytes": 278292,
+    "title": "File:Seiko SKX007.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Ashley Pomeroy",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seiko_SKX007.jpg"
+  },
+  "jewellery": {
+    "category": "Jewellery",
+    "kind": "category",
+    "file": "jewellery.jpg",
+    "bytes": 1127334,
+    "title": "File:Jasper earrings and necklace.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Durova",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jasper_earrings_and_necklace.jpg"
+  },
+  "wallets-and-purses": {
+    "category": "Wallets & Purses",
+    "kind": "category",
+    "file": "wallets-and-purses.jpg",
+    "bytes": 297451,
+    "license": "Wikimedia Commons CC / PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WalletMpegMan.jpg"
+  },
+  "mobile-phones": {
+    "category": "Mobile Phones",
+    "kind": "category",
+    "file": "mobile-phones.jpg",
+    "bytes": 104282,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg"
+  },
+  "bags-and-backpacks": {
+    "category": "Bags & Backpacks",
+    "kind": "category",
+    "file": "bags-and-backpacks.jpg",
+    "bytes": 194167,
+    "license": "Wikimedia Commons CC / PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rucksack1.jpg"
+  },
+  "keys-and-keychains": {
+    "category": "Keys & Keychains",
+    "kind": "category",
+    "file": "keys-and-keychains.jpg",
+    "bytes": 37302,
+    "title": "The little key ring",
+    "license": "BY 2.0",
+    "author": "conall..",
+    "sourceUrl": "https://www.flickr.com/photos/16176711@N02/52679024439"
+  },
+  "eyeglasses": {
+    "category": "Eyeglasses",
+    "kind": "category",
+    "file": "eyeglasses.jpg",
+    "bytes": 73929,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg"
+  },
+  "books-and-notebooks": {
+    "category": "Books & Notebooks",
+    "kind": "category",
+    "file": "books-and-notebooks.jpg",
+    "bytes": 129418,
+    "license": "Wikimedia Commons CC / PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Notebooks.jpg"
+  },
+  "documents-and-certificates": {
+    "category": "Documents & Certificates",
+    "kind": "category",
+    "file": "documents-and-certificates.jpg",
+    "bytes": 124274,
+    "license": "Wikimedia Commons CC / PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_folder.JPG"
+  },
+  "id-cards": {
+    "category": "ID Cards",
+    "kind": "category",
+    "file": "id-cards.jpg",
+    "bytes": 241477,
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Finnish_ID_card_(front_side).jpg"
+  },
+  "atm-credit-cards": {
+    "category": "ATM & Credit Cards",
+    "kind": "category",
+    "file": "atm-credit-cards.jpg",
+    "bytes": 103905,
+    "license": "Wikimedia Commons CC / PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg"
+  },
+  "earphones-and-headphones": {
+    "category": "Earphones & Headphones",
+    "kind": "category",
+    "file": "earphones-and-headphones.jpg",
+    "bytes": 19479,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirPods_5.jpg"
+  },
+  "chargers-and-cables": {
+    "category": "Chargers & Cables",
+    "kind": "category",
+    "file": "chargers-and-cables.jpg",
+    "bytes": 60939,
+    "license": "Wikimedia Commons CC / PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Notebook-Computer-AC-Adapter.jpg"
+  },
+  "power-banks": {
+    "category": "Power Banks",
+    "kind": "category",
+    "file": "power-banks.jpg",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portable_power_bank.jpg"
+  },
+  "cameras": {
+    "category": "Cameras",
+    "kind": "category",
+    "file": "cameras.jpg",
+    "bytes": 126090,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikon_D750_01.jpg"
+  },
+  "electronic-accessories": {
+    "category": "Electronic Accessories",
+    "kind": "category",
+    "file": "electronic-accessories.jpg",
+    "bytes": 79038,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FX-77.JPG"
+  },
+  "clothing-and-footwear": {
+    "category": "Clothing & Footwear",
+    "kind": "category",
+    "file": "clothing-and-footwear.jpg",
+    "bytes": 53809,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MA-1_Jacket_in_petrol.jpg"
+  },
+  "water-bottles": {
+    "category": "Water Bottles",
+    "kind": "category",
+    "file": "water-bottles.jpg",
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Multi-use_water_bottle.JPG"
+  },
+  "toys": {
+    "category": "Toys",
+    "kind": "category",
+    "file": "toys.jpg",
+    "bytes": 880674,
+    "license": "Public Domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg"
+  },
+  "umbrellas": {
+    "category": "Umbrellas",
+    "kind": "category",
+    "file": "umbrellas.jpg",
+    "bytes": 33499,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg"
+  },
+  "luggage": {
+    "category": "Luggage",
+    "kind": "category",
+    "file": "luggage.jpg",
+    "bytes": 238878,
+    "license": "Wikimedia Commons CC / PD",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suitcase1.jpg"
+  },
+  "sports-equipment": {
+    "category": "Sports Equipment",
+    "kind": "category",
+    "file": "sports-equipment.jpg",
+    "bytes": 15111,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Squash-racquet-and-ball.jpg"
+  },
+  "vehicle-accessories": {
+    "category": "Vehicle Accessories",
+    "kind": "category",
+    "file": "vehicle-accessories.jpg",
+    "bytes": 170411,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valentino_Rossi%27s_AGV_helmets.jpg"
+  },
+  "other": {
+    "category": "Other",
+    "kind": "category",
+    "file": "other.jpg",
+    "bytes": 99213,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg"
+  },
+  "demo-laptop-ultrabook": {
+    "category": "Electronics",
+    "kind": "demo",
+    "file": "demo-laptop-ultrabook.jpg",
+    "bytes": 169484,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_2_(blurred).jpg"
+  },
+  "demo-sunglasses": {
+    "category": "Clothing & Eyewear",
+    "kind": "demo",
+    "file": "demo-sunglasses.jpg",
+    "bytes": 158597,
+    "license": "CC0 Unsplash",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allef_Vinicius_2016-10-20_(Unsplash)_(cropped).jpg"
+  },
+  "demo-motorcycle-keys": {
+    "category": "Keys & Access Cards",
+    "kind": "demo",
+    "file": "demo-motorcycle-keys.jpg",
+    "bytes": 252015,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg"
+  },
+  "demo-messenger-bag": {
+    "category": "Bags & Luggage",
+    "kind": "demo",
+    "file": "demo-messenger-bag.jpg",
+    "bytes": 228569,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timbuk2_custom-made_messenger_bag_%E2%80%9EDeeDog%E2%80%9C.JPG"
+  },
+  "demo-graphite-backpack": {
+    "category": "Bags & Luggage",
+    "kind": "demo",
+    "file": "demo-graphite-backpack.jpg",
+    "bytes": 81327,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satchel_and_laptop.jpg"
+  },
+  "demo-smartwatch": {
+    "category": "Watches",
+    "kind": "demo",
+    "file": "demo-smartwatch.jpg",
+    "bytes": 59216,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch.jpg"
+  },
+  "demo-drawing-roll": {
+    "category": "Documents & Certificates",
+    "kind": "demo",
+    "file": "demo-drawing-roll.jpg",
+    "bytes": 118183,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lever_arch_file.jpg"
+  },
+  "demo-steel-bottle": {
+    "category": "Water Bottles",
+    "kind": "demo",
+    "file": "demo-steel-bottle.jpg",
+    "bytes": 253669,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thermos.JPG"
+  },
+  "demo-card-sleeve": {
+    "category": "Wallet & IDs",
+    "kind": "demo",
+    "file": "demo-card-sleeve.jpg",
+    "bytes": 366845,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aarong_leather_wallet.jpg"
+  },
+  "demo-camera-pouch": {
+    "category": "Cameras",
+    "kind": "demo",
+    "file": "demo-camera-pouch.jpg",
+    "bytes": 173026,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamerav%C3%A4ska_tom.jpg"
+  },
+  "demo-laptop-sleeve": {
+    "category": "Laptops & Tablets",
+    "kind": "demo",
+    "file": "demo-laptop-sleeve.jpg",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laptop_stand.jpg"
+  },
+  "demo-car-key-fob": {
+    "category": "Keys & Keychains",
+    "kind": "demo",
+    "file": "demo-car-key-fob.jpg",
+    "bytes": 52523,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autoschl%C3%BCssel_Deutschlandmuseum_Berlin,_CC_BY-SA_4.0.jpg"
+  },
+  "demo-headphones-akg": {
+    "category": "Earphones & Headphones",
+    "kind": "demo",
+    "file": "demo-headphones-akg.jpg",
+    "bytes": 124276,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg"
+  },
+  "demo-sneakers": {
+    "category": "Clothing & Footwear",
+    "kind": "demo",
+    "file": "demo-sneakers.jpg",
+    "bytes": 157811,
+    "license": "Wikimedia Commons CC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg"
+  },
+  "demo-reading-glasses": {
+    "category": "Eyeglasses",
+    "kind": "demo",
+    "file": "demo-reading-glasses.jpg",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buch_-_Lesen_-_Lekt%C3%BCre_-_Brille_-_Tasse_Tee.jpg"
+  }
+}

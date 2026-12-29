@@ -1,0 +1,14 @@
+{
+  "name": "smart-lost-found",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Root runner delegating dev/build/lint scripts to separate backend and frontend packages",
+  "scripts": {
+    "dev": "node scripts/run-dev.mjs",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck",
+    "lint": "npm --prefix backend run lint && npm --prefix frontend run lint",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build"
+  }
+}
